@@ -1,0 +1,1 @@
+This is a simple landing page meant to practise my html and css skills. 
